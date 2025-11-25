@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100vh;
+    width: 100vw;
+    background-image: url(./image.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 4px 0;
+}
+
+h1{
+    padding-top: 12rem;
+    font-size: 2rem;
+    color: rgba(255, 61, 61, 0.68);
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Russo One', sans-serif;
+}
+
+button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    background-color: rgba(91, 79, 79, 0.326);
+    color: rgba(162, 160, 160, 0.84);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background-color: rgba(255, 114, 114, 0.68);
+    color: white;
+    transform: scale(1.05);
+}
